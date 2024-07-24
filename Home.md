@@ -1,6 +1,6 @@
 # Welcome to the glidelytra wiki!
 
-Basics## 
+### Basics
 Glidelytra (Glide-lytra) is a elytra overhaul mod focused on rebalancing the elytra with a heavy focus on the legacy console edition Glide Minigame!
 
 ## Changes to how you fly with the Elytra; 
