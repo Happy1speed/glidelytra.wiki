@@ -5,6 +5,7 @@ You can tint your boost ring particle by placing any vanilla stained glass under
 You can also make the boost ring particle not display by putting a regular piece of glass there instead.
 The Boost ring will still function.
 
+## Creative Aerial Accelerators
 
 There are also Creative Aerial Accelerators which don't require a structure to be built around them, specifically made for map makers.
 They don't have a recipe but can be broken in survival mode.
