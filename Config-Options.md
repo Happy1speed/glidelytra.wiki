@@ -45,3 +45,15 @@ Is Disabled by default.
 ## 10. "Vanilla Elytra Durability Behavior"
 
 When enabled, the Elytra will lose durability like normal instead of using the custom system.
+
+## 11. "Boost Block Amplifier"
+
+A Decimal Number representing how much boost the aerial accelerators give.
+
+## 12. "Give Fast Glide Effect"
+
+If False, Aerial Accelerators will not apply the anti-drag effect after boosting a player. 
+
+## 13. "Boost Block Height Modifier
+
+If True, Aerial Accelerators will boost the player more if the boost ring is built at a higher y level.
