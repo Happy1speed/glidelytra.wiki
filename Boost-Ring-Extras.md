@@ -8,4 +8,5 @@ The Boost ring will still function.
 ## Creative Aerial Accelerators
 
 There are also Creative Aerial Accelerators which don't require a structure to be built around them, specifically made for map makers.
-They don't have a recipe but can be broken in survival mode.
+They don't have a recipe but can be broken by hand in survival mode.
+Creative Aerial Accelerators are invisible when placed and render a particle at their location when the player is within 4 blocks.
